@@ -1,0 +1,15 @@
+body
+    {
+         margin: 0;
+    padding: 0;
+    background-color: #17a2b8;
+    height: 100vh;
+    background-image: url("6829.JPG");
+      background-repeat: no-repeat;
+   background-size: cover;
+  -moz-background-size: cover;
+  -webkit-background-size: cover;
+  -o-background-size: cover;
+  -ms-background-size: cover;
+  background-position: center center;
+    }
